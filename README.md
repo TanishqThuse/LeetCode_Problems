@@ -43,6 +43,7 @@ I am going to keep a track of all problems i have solved after the date 11/08/20
 | [1890-sum-of-beauty-of-all-substrings](https://github.com/TanishqThuse/LeetCode_Problems/tree/master/1890-sum-of-beauty-of-all-substrings) |
 | [2054-the-number-of-the-smallest-unoccupied-chair](https://github.com/TanishqThuse/LeetCode_Problems/tree/master/2054-the-number-of-the-smallest-unoccupied-chair) |
 | [2059-unique-length-3-palindromic-subsequences](https://github.com/TanishqThuse/LeetCode_Problems/tree/master/2059-unique-length-3-palindromic-subsequences) |
+| [2262-total-appeal-of-a-string](https://github.com/TanishqThuse/LeetCode_Problems/tree/master/2262-total-appeal-of-a-string) |
 | [2300-construct-string-with-repeat-limit](https://github.com/TanishqThuse/LeetCode_Problems/tree/master/2300-construct-string-with-repeat-limit) |
 | [2356-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/TanishqThuse/LeetCode_Problems/tree/master/2356-largest-combination-with-bitwise-and-greater-than-zero) |
 | [2377-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/TanishqThuse/LeetCode_Problems/tree/master/2377-check-if-number-has-equal-digit-count-and-digit-value) |
@@ -109,6 +110,7 @@ I am going to keep a track of all problems i have solved after the date 11/08/20
 | [2095-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/TanishqThuse/LeetCode_Problems/tree/master/2095-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2221-check-if-a-parentheses-string-can-be-valid](https://github.com/TanishqThuse/LeetCode_Problems/tree/master/2221-check-if-a-parentheses-string-can-be-valid) |
 | [2232-adding-spaces-to-a-string](https://github.com/TanishqThuse/LeetCode_Problems/tree/master/2232-adding-spaces-to-a-string) |
+| [2262-total-appeal-of-a-string](https://github.com/TanishqThuse/LeetCode_Problems/tree/master/2262-total-appeal-of-a-string) |
 | [2292-counting-words-with-a-given-prefix](https://github.com/TanishqThuse/LeetCode_Problems/tree/master/2292-counting-words-with-a-given-prefix) |
 | [2300-construct-string-with-repeat-limit](https://github.com/TanishqThuse/LeetCode_Problems/tree/master/2300-construct-string-with-repeat-limit) |
 | [2346-largest-3-same-digit-number-in-string](https://github.com/TanishqThuse/LeetCode_Problems/tree/master/2346-largest-3-same-digit-number-in-string) |
@@ -550,6 +552,7 @@ I am going to keep a track of all problems i have solved after the date 11/08/20
 | [1402-count-square-submatrices-with-all-ones](https://github.com/TanishqThuse/LeetCode_Problems/tree/master/1402-count-square-submatrices-with-all-ones) |
 | [1458-max-dot-product-of-two-subsequences](https://github.com/TanishqThuse/LeetCode_Problems/tree/master/1458-max-dot-product-of-two-subsequences) |
 | [2164-two-best-non-overlapping-events](https://github.com/TanishqThuse/LeetCode_Problems/tree/master/2164-two-best-non-overlapping-events) |
+| [2262-total-appeal-of-a-string](https://github.com/TanishqThuse/LeetCode_Problems/tree/master/2262-total-appeal-of-a-string) |
 | [2554-minimum-total-distance-traveled](https://github.com/TanishqThuse/LeetCode_Problems/tree/master/2554-minimum-total-distance-traveled) |
 | [2562-count-ways-to-build-good-strings](https://github.com/TanishqThuse/LeetCode_Problems/tree/master/2562-count-ways-to-build-good-strings) |
 | [2586-longest-square-streak-in-an-array](https://github.com/TanishqThuse/LeetCode_Problems/tree/master/2586-longest-square-streak-in-an-array) |
